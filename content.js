@@ -383,7 +383,7 @@ const content = {
       videos: [
         {
           title: { es: "Inventario", en: "Inventory" },
-          youtube: "", // Demo del sistema de inventario.
+          youtube: "https://youtu.be/hpJt-XiyYu4?si=PMgtesgFCfKNzPzg", // Demo del sistema de inventario.
         },
       ],
     },
