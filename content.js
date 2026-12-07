@@ -351,6 +351,43 @@ const content = {
   // Fichas de sistemas. La primera foto es la portada. videos admite uno o varios MP4.
   systems: [
     {
+      id: "inventory-system",
+      title: { es: "Sistema de inventario", en: "Inventory system" },
+      tags: ["Luau", "Roblox Studio"],
+      summary: {
+        es: "El jugador recoge objetos y revisa su capacidad en un inventario con categorías, búsqueda y filtros.",
+        en: "Players pick up items and check their capacity in an inventory with categories, search, and filters.",
+      },
+      contribution: {
+        es: "Diseñé la arquitectura e integré el inventario con la recolección, la fabricación y los generadores. Usé IA como apoyo para escribir Luau y revisé y probé el código en Studio.",
+        en: "I designed the architecture and integrated the inventory with item pickups, crafting, and generators. I used AI to help write Luau, then reviewed and tested the code in Studio.",
+      },
+      flow: [
+        {
+          title: { es: "Recoger", en: "Pick up" },
+          description: { es: "Recoge un objeto y búscalo en el inventario.", en: "Pick up an item and find it in your inventory." },
+        },
+        {
+          title: { es: "Encontrar", en: "Find" },
+          description: { es: "Busca por nombre o usa las categorías y los filtros.", en: "Search by name or browse with categories and filters." },
+        },
+        {
+          title: { es: "Revisar capacidad", en: "Check capacity" },
+          description: { es: "Consulta cuánto espacio te queda.", en: "See how much space you have left." },
+        },
+      ],
+      photos: [
+        { image: "media/inventory.png", caption: { es: "Inventario en PC", en: "Desktop inventory" }, label: { es: "PC", en: "Desktop" } },
+        { image: "media/inventory-mobile.png", caption: { es: "Inventario en móvil horizontal", en: "Inventory in mobile landscape" }, label: { es: "Móvil", en: "Mobile" } },
+      ],
+      videos: [
+        {
+          title: { es: "Inventario", en: "Inventory" },
+          youtube: "", // Demo del sistema de inventario.
+        },
+      ],
+    },
+    {
       id: "crafting",
       title: { es: "Fabricación y forja", en: "Crafting & forging" },
       tags: [
